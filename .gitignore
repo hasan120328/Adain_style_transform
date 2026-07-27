@@ -1,5 +1,6 @@
 # Virtual Environment
 venv/
-env/
-ENV/
 .venv/
+env/
+__pycache__/
+*.pyc
